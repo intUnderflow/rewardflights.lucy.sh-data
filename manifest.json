@@ -4,7 +4,7 @@
  "counts": {
   "airlines": 1,
   "places": 194,
-  "routeDates": 61544,
+  "routeDates": 61310,
   "routes": 397
  },
  "epoch": "2026-01-01",
@@ -14,6 +14,6 @@
   "note": "Derived from github.com/intUnderflow/rewardflights. Availability facts provided as-is, with no warranty and no guarantee of accuracy or bookability.",
   "repo": "https://github.com/intUnderflow/rewardflights"
  },
- "t": 1796947204,
- "v": "436acede9428e1bcb4b2477e1bd7c4276cc9c704"
+ "t": 1797033610,
+ "v": "4cef861b300a6ada6e5af38ce7cbc4a2e048c499"
 }
